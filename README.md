@@ -29,16 +29,9 @@ Focuses on profit by region, monthly profit trends, sales versus profit comparis
 
 ## Project File
 `Sales_Performance_Dashboard.pbix`
-## Dashboard Preview
 
-### 1. Sales Overview
-![Sales Overview](sales-overview.png)
 
-### 2. Product & Customer Insights
-![Product & Customer Insights](product-customer-insights.png)
 
-### 3. Profitability & Regional Analysis
-![Profitability & Regional Analysis](profitability-regional-analysis.png)
 
 Conclusion
 This project demonstrates how Power BI can be used to transform sales data into interactive visual reports and meaningful business insights.
